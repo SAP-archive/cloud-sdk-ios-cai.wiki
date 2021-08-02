@@ -1,6 +1,13 @@
 Overview of [message types](https://help.sap.com/viewer/a4522a393d2b4643812b7caadfe90c18/latest/en-US/ad3681adae824f8a96cbcf8b889a4ffc.html
 ) and responses of the [UI data model](https://github.wdf.sap.corp/ML-Leonardo/ML-CAI-assistantui-web/wiki/JSON-Schema-for-UI-display-objects).
 
+- [Text](#text)
+- [Quick Replies](#quick-replies)
+- [List](#list)
+- [Object](#object)
+- [Picture](#picture)
+- [Carousel](#carousel)
+- [Buttons](#buttons)
 
 ## Text
 
